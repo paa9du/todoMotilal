@@ -1,0 +1,107 @@
+{
+  "appConfig": {
+    "appName": "TaskFlow Dark",
+    "applicationId": "com.whitelabel.taskflow.dark",
+    "version": "1.0.0"
+  },
+  "themeConfig": {
+    "themeMode": "dark",
+    "lightTheme": {
+      "primaryColor": "#10B981",
+      "secondaryColor": "#06B6D4",
+      "backgroundColor": "#F0FDF4",
+      "surfaceColor": "#FFFFFF",
+      "errorColor": "#DC2626",
+      "onPrimaryColor": "#FFFFFF",
+      "onSecondaryColor": "#FFFFFF",
+      "onBackgroundColor": "#166534",
+      "onSurfaceColor": "#1F2937",
+      "successColor": "#22C55E",
+      "warningColor": "#F59E0B"
+    },
+    "darkTheme": {
+      "primaryColor": "#34D399",
+      "secondaryColor": "#22D3EE",
+      "backgroundColor": "#022C22",
+      "surfaceColor": "#064E3B",
+      "errorColor": "#F87171",
+      "onPrimaryColor": "#022C22",
+      "onSecondaryColor": "#022C22",
+      "onBackgroundColor": "#D1FAE5",
+      "onSurfaceColor": "#A7F3D0",
+      "successColor": "#4ADE80",
+      "warningColor": "#FBBF24"
+    }
+  },
+  "uiComponents": {
+    "appBar": {
+      "visible": true,
+      "showLogo": false,
+      "centerTitle": false
+    },
+    "searchBar": {
+      "visible": true,
+      "placeholder": "Find your tasks...",
+      "showFilterIcon": false
+    },
+    "addButton": {
+      "visible": true,
+      "style": "extended",
+      "position": "bottomRight",
+      "label": "Create Task"
+    },
+    "filterOptions": {
+      "visible": true,
+      "filters": [
+        {"id": "all", "label": "All Tasks", "icon": "list"},
+        {"id": "pending", "label": "In Progress", "icon": "pending"},
+        {"id": "completed", "label": "Done", "icon": "check_circle"}
+      ]
+    },
+    "sortOptions": {
+      "visible": false,
+      "options": []
+    },
+    "todoItem": {
+      "showPriority": true,
+      "showDueDate": true,
+      "showCategory": false,
+      "enableSwipeActions": false,
+      "swipeActions": {
+        "leftToRight": "complete",
+        "rightToLeft": "delete"
+      }
+    },
+    "emptyState": {
+      "visible": true,
+      "title": "Your task list is empty",
+      "subtitle": "Create a new task to get started",
+      "showIllustration": true
+    }
+  },
+  "dynamicComponents": [
+    {
+      "id": "stats_banner",
+      "type": "info_banner",
+      "visible": true,
+      "config": {
+        "showCompletedCount": true,
+        "showPendingCount": true,
+        "showProgressBar": true
+      }
+    }
+  ],
+  "features": {
+    "enableNotifications": false,
+    "enableSync": false,
+    "enableOfflineMode": true,
+    "enableAnalytics": false,
+    "maxTasksPerDay": 100,
+    "allowPriorityLevels": true,
+    "priorityLevels": [
+      {"id": "low", "label": "Low", "color": "#10B981"},
+      {"id": "medium", "label": "Medium", "color": "#F59E0B"},
+      {"id": "high", "label": "Urgent", "color": "#EF4444"}
+    ]
+  }
+}

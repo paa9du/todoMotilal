@@ -1,0 +1,45 @@
+name: todomotilal
+description: "White-Label Configurable To-Do App with API-Driven UI and Dynamic Components"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  
+  # State Management - BLoC
+  flutter_bloc: ^8.1.6
+  bloc: ^8.1.4
+  equatable: ^2.0.5
+  
+  # Dependency Injection
+  get_it: ^7.7.0
+  
+  # UUID for unique IDs
+  uuid: ^4.4.2
+  
+  # JSON Serialization
+  json_annotation: ^4.9.0
+  
+  # Local Database
+  sqflite: ^2.3.3+2
+  path: ^1.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.12
+  json_serializable: ^6.8.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/config/

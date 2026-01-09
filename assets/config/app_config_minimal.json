@@ -1,0 +1,88 @@
+{
+  "appConfig": {
+    "appName": "Minimal Tasks",
+    "applicationId": "com.whitelabel.minimal",
+    "version": "1.0.0"
+  },
+  "themeConfig": {
+    "themeMode": "light",
+    "lightTheme": {
+      "primaryColor": "#1F2937",
+      "secondaryColor": "#4B5563",
+      "backgroundColor": "#FFFFFF",
+      "surfaceColor": "#F9FAFB",
+      "errorColor": "#B91C1C",
+      "onPrimaryColor": "#FFFFFF",
+      "onSecondaryColor": "#FFFFFF",
+      "onBackgroundColor": "#111827",
+      "onSurfaceColor": "#374151",
+      "successColor": "#15803D",
+      "warningColor": "#B45309"
+    },
+    "darkTheme": {
+      "primaryColor": "#E5E7EB",
+      "secondaryColor": "#9CA3AF",
+      "backgroundColor": "#111827",
+      "surfaceColor": "#1F2937",
+      "errorColor": "#FCA5A5",
+      "onPrimaryColor": "#111827",
+      "onSecondaryColor": "#111827",
+      "onBackgroundColor": "#F3F4F6",
+      "onSurfaceColor": "#D1D5DB",
+      "successColor": "#86EFAC",
+      "warningColor": "#FCD34D"
+    }
+  },
+  "uiComponents": {
+    "appBar": {
+      "visible": true,
+      "showLogo": false,
+      "centerTitle": true
+    },
+    "searchBar": {
+      "visible": false,
+      "placeholder": "",
+      "showFilterIcon": false
+    },
+    "addButton": {
+      "visible": true,
+      "style": "fab",
+      "position": "bottomRight",
+      "label": "Add"
+    },
+    "filterOptions": {
+      "visible": false,
+      "filters": []
+    },
+    "sortOptions": {
+      "visible": false,
+      "options": []
+    },
+    "todoItem": {
+      "showPriority": false,
+      "showDueDate": false,
+      "showCategory": false,
+      "enableSwipeActions": true,
+      "swipeActions": {
+        "leftToRight": "complete",
+        "rightToLeft": "delete"
+      }
+    },
+    "emptyState": {
+      "visible": true,
+      "title": "Nothing here",
+      "subtitle": "Add your first task",
+      "showIllustration": false
+    }
+  },
+  "dynamicComponents": [],
+  "features": {
+    "enableNotifications": false,
+    "enableSync": false,
+    "enableOfflineMode": true,
+    "enableAnalytics": false,
+    "maxTasksPerDay": 20,
+    "allowPriorityLevels": false,
+    "priorityLevels": []
+  }
+}
